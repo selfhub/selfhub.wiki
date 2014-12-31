@@ -10,7 +10,6 @@ To interact with AWS on your local environment you will need to set up an AWS ac
 1. If there are no users create a new user.
 1. Click show user security credentials
 1. Copy the security credentials into the .ENV
-1. TEMP: go to s3.js and change bucket prefix adding the username dash. (do not commit this.)
-1. Go to console aws click s3 and click on create bucket link.
-1. Build a bucket with the appropriate prefix
+1. Go to the AWS console and create a new bucket.
+1. Build a bucket with the same prefix as the BUCKET_PREFIX variable inside the s3.js file.
 
