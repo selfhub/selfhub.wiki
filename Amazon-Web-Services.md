@@ -4,7 +4,7 @@
 To interact with AWS on your local environment you will need to set up an AWS account.
 ###Create AWS Account
 
-1. Sign in with amazon credentials.
+1. Sign in at [Amazon AWS](http://aws.amazon.com/)
 1. Get a call from the Amazon robot.
 1. Go to My account security credentials.
 1. Enter a username (name does not matter)
