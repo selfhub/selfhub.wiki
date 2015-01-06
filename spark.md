@@ -28,3 +28,8 @@ export AWS_SECRET_ACCESS_KEY=a0bCd+12EFGHi3Jk4lM5nOp6qrS7t8vwxY9ZAB0c
 ```
 
 https://spark.apache.org/docs/1.1.1/ec2-scripts.html
+
+
+Possibly helpful:
+
+[ampcamp](http://ampcamp.berkeley.edu/3/exercises/launching-a-bdas-cluster-on-ec2.html)
