@@ -29,7 +29,9 @@ export AWS_SECRET_ACCESS_KEY=a0bCd+12EFGHi3Jk4lM5nOp6qrS7t8vwxY9ZAB0c
 
 https://spark.apache.org/docs/1.1.1/ec2-scripts.html
 
+launch command:
 
+    /usr/local/Cellar/apache-spark/1.2.0/libexec/ec2/spark-ec2 -k dug-key-pair-useast1 -i dug-key-pair-useast1.pem -z us-east-1d -s 1 launch spork-lc
 Possibly helpful:
 
 [ampcamp](http://ampcamp.berkeley.edu/3/exercises/launching-a-bdas-cluster-on-ec2.html)
