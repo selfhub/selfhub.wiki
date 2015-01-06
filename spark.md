@@ -18,8 +18,10 @@ where `1.2.0` is the latest release
 ### AWS setup:
 
 [http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html)
+
 [http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/set-up-ec2-cli-linux.html#setting_up_ec2_command_linux](http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/set-up-ec2-cli-linux.html#setting_up_ec2_command_linux)
 
+[http://docs.aws.amazon.com/AutoScaling/latest/DeveloperGuide/GettingStartedTutorial.html](http://docs.aws.amazon.com/AutoScaling/latest/DeveloperGuide/GettingStartedTutorial.html)
 ```
 export AWS_ACCESS_KEY_ID=ABCDE01FGHIJKLMNO2PQ
 export AWS_SECRET_ACCESS_KEY=a0bCd+12EFGHi3Jk4lM5nOp6qrS7t8vwxY9ZAB0c
