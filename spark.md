@@ -38,6 +38,7 @@ Possibly helpful:
 
 ### EMR
 [pricing](http://aws.amazon.com/ec2/pricing/)
+
 [AWS tutorial](https://aws.amazon.com/articles/Elastic-MapReduce/4926593393724923)
 ```
 aws emr create-cluster --name SparkCluster --ami-version 3.2 --instance-type m3.xlarge --instance-count 1 --ec2-attributes KeyName=dug-key-pair-uswest1 --applications Name=Hive --bootstrap-actions Path=s3://support.elasticmapreduce/spark/install-spark
