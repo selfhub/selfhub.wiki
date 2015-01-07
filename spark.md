@@ -37,6 +37,7 @@ Possibly helpful:
 [ampcamp](http://ampcamp.berkeley.edu/3/exercises/launching-a-bdas-cluster-on-ec2.html)
 
 ### EMR
+[pricing](http://aws.amazon.com/ec2/pricing/)
 [AWS tutorial](https://aws.amazon.com/articles/Elastic-MapReduce/4926593393724923)
 ```
 aws emr create-cluster --name SparkCluster --ami-version 3.2 --instance-type m3.xlarge --instance-count 1 --ec2-attributes KeyName=dug-key-pair-uswest1 --applications Name=Hive --bootstrap-actions Path=s3://support.elasticmapreduce/spark/install-spark
@@ -58,6 +59,7 @@ Spark shell, python:
 MASTER=yarn-client /home/hadoop/spark/bin/pyspark
 ```
 [EMR dashboard](https://console.aws.amazon.com/elasticmapreduce/home?region=us-west-1)
+
 Most important of all, termination:
 ```
 aws emr terminate-clusters --cluster-id j-1A2B3C4D56E7
