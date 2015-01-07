@@ -14,7 +14,12 @@ To interact with AWS on your local environment you will need to set up an AWS ac
 1. Build a bucket with the same prefix as the BUCKET_PREFIX variable inside the s3.js file.
 
 ### uploading data via curl
-edit `SchemaController` to assign `userID` from `request.params.userID`, then
+Before:
+
+1. edit `SchemaController` to assign `userID` from `request.params.userID`
+1. remove the call to `userController.checkAuth` from the middleware: `app.use("/api/schema", schemaRouter);`
+
+Then:
 ```
 curl -v -F "file=@0ixqPW8f.csv" -X PUT http://localhost:8000/api/schema/fitbit/0ixqPW8f
 ```
