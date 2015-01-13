@@ -45,8 +45,10 @@ aws emr create-cluster --name SparkCluster --ami-version 3.2 --instance-type m3.
 ```
 follow progress with
 ```
-sws emr describe-cluster --cluster-id j-1A2B3C4D56E7
+aws emr describe-cluster --cluster-id j-1A2B3C4D56E7
 ```
+(where `j-1A2B3C4D56E7` is the `ClusterId` returned by the `aws emr create-cluster` command)
+
 SSH:
 ```
 ssh hadoop@ec2-01-234-567-890.us-west-1.compute.amazonaws.com -i ~/dug-key-pair-uswest1.pem
