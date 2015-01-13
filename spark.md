@@ -53,6 +53,8 @@ SSH:
 ```
 ssh hadoop@ec2-01-234-567-890.us-west-1.compute.amazonaws.com -i ~/dug-key-pair-uswest1.pem
 ```
+where `hadoop` is the value of `Cluster.Applications[0].Name` in the JSON returned by `aws emr describe-cluster`, `ec2-01-234-567-890.us-west-1.compute.amazonaws.com` is `Cluster.MasterPublicDnsName`, and `~/dug-key-pair-uswest1.pem` is the path to your key par.
+
 Spark shell, scala:
 ```
 MASTER=yarn-client /home/hadoop/spark/bin/spark-shell
